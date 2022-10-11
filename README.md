@@ -114,11 +114,13 @@ https://user-images.githubusercontent.com/20244432/149737035-a6fac3e2-02d6-44f3-
 
 描述：此项目是一款专业的数据化企业服务SAAS产品，旨在为企业解决人事管理、招聘管理、考勤管理、审批应用、数据分析、协同办公等工作难题和管理痛点。
 
-技术栈: java, kotlin, react native
+技术栈: java, kotlin, react native, Vue2
 
 
 
 app端主要负责我的邮箱,我的日志模块和其他模块UI调整,新界面多采用kotlin编写,我的日志主要是使用react native.
+
+
 Web端主要负责绩效考核模块,包括我的工作和工作计划详情,公司通讯录,红旗邮件(vue + iview)等
 
 

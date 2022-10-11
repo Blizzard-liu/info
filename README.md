@@ -7,12 +7,12 @@
 
 # 个人信息
 
- - 刘博/男/1992
+ - 刘博/男/1992年/未婚
  - 本科/安徽新华学院/安全工程专业
- - 工作年限：6年
+ - 工作年限：7年
  - Github：https://github.com/Blizzard-liu
  - 期望职位：Web前端
- - 期望薪资：税前月薪12k~15k
+
 
 
 ---
@@ -21,7 +21,7 @@
 
 - 手机：19956518671（```微信号```）
 - Email：1095796478@qq.com （```或 blizzard.liubo@gmail.com```）
-- 现居： 合肥瑶海恒大城
+- 现居： 合肥包河区
 
 ---
 
@@ -29,6 +29,22 @@
 
 
 ## 合肥赛为智能有限公司(上市公司) ( 2020.03 ~ 至今 ) 
+
+### 合肥轨道交通项目
+合肥地铁签约项目,桌面端低代码平台,实时监控地铁站台各个设备的运行情况,主要包括的模块有工程页面制作,组件拖拽,精灵页面制作,视频监控.实时报警,点位管理,菜单管理等
+
+- 主要负责Electron项目搭建,平台层面开发,组件拖拽,工程页面和精灵页面开发,项目难点攻克
+- 技术栈: electron16+vue3+vite2+element-plus
+
+![0050137099a0a2d3ecfd1494d2bda90](https://user-images.githubusercontent.com/20244432/195043606-485043c6-f099-4ea9-a899-4f5a725c46bf.jpg)
+![fcf8376758ff989fc3df9ef3d77b5cd](https://user-images.githubusercontent.com/20244432/195043658-59aa5d0a-f95a-4ad2-ad02-b84c4e5bf5ef.jpg)
+![0102cb21fb697a141528ba6660eb8be](https://user-images.githubusercontent.com/20244432/195043685-280eb0bd-4d3d-47b7-b0a7-510da101c3af.jpg)
+![0547248ddb4c67cea1a8ccb7462899f](https://user-images.githubusercontent.com/20244432/195043719-d9ea84a8-66d1-495a-86e2-eb75a576a7ba.jpg)
+
+
+
+
+
 
 ### 财务报销系统
 财务报销系统的目的是为了减少线下繁琐的报销流程，方便快捷的在线上处理完基本流程，提升工作效率，缩短报销周期。本系统基于钉钉微应用开发，有手机端版本和pc端版本，同时还有报销管理后台，本系统前端项目都是本人独自开发完成

@@ -49,8 +49,10 @@
 
 
 <img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/74aee6da-8879-45c6-8557-f3fd1274b8fd" />
-<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/10b70106-c138-4879-a4f0-d3b3fd8d489b" />
-<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162328_414" src="https://github.com/user-attachments/assets/dbbc9f5c-1af8-48a9-8f9b-942ae153d2ee" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162413_449" src="https://github.com/user-attachments/assets/8bc7f123-f826-4d0e-bc97-0584609bc02b" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162314_266" src="https://github.com/user-attachments/assets/62ebfe82-6cd5-4138-9ae1-d20df0d50ee1" />
+
+
 <img width="1920" height="1080" alt="ScreenShot_2026-12-03_162328_414" src="https://github.com/user-attachments/assets/929729ca-09bb-4b89-aa04-db50ef85cbea" />
 <img width="1920" height="1080" alt="ScreenShot_2026-12-03_162242_625" src="https://github.com/user-attachments/assets/e249d2af-d4a0-4a58-b9e9-07e2a1a408b8" />
 

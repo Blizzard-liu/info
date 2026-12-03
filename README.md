@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/a4293165-1d45-4e1a-8d26-6fa3fe6fd5a3" />
 # Web前端开发
 
 
@@ -46,10 +47,13 @@
 - 主要负责Electron项目搭建,平台层面开发,组件拖拽,工程页面和精灵页面开发,项目难点攻克
 - 技术栈: electron16+vue3+vite2+element-plus
 
-![0050137099a0a2d3ecfd1494d2bda90](https://user-images.githubusercontent.com/20244432/195043606-485043c6-f099-4ea9-a899-4f5a725c46bf.jpg)
-![fcf8376758ff989fc3df9ef3d77b5cd](https://user-images.githubusercontent.com/20244432/195043658-59aa5d0a-f95a-4ad2-ad02-b84c4e5bf5ef.jpg)
-![0102cb21fb697a141528ba6660eb8be](https://user-images.githubusercontent.com/20244432/195043685-280eb0bd-4d3d-47b7-b0a7-510da101c3af.jpg)
-![0547248ddb4c67cea1a8ccb7462899f](https://user-images.githubusercontent.com/20244432/195043719-d9ea84a8-66d1-495a-86e2-eb75a576a7ba.jpg)
+
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/74aee6da-8879-45c6-8557-f3fd1274b8fd" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/10b70106-c138-4879-a4f0-d3b3fd8d489b" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162328_414" src="https://github.com/user-attachments/assets/dbbc9f5c-1af8-48a9-8f9b-942ae153d2ee" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162328_414" src="https://github.com/user-attachments/assets/929729ca-09bb-4b89-aa04-db50ef85cbea" />
+<img width="1920" height="1080" alt="ScreenShot_2026-12-03_162242_625" src="https://github.com/user-attachments/assets/e249d2af-d4a0-4a58-b9e9-07e2a1a408b8" />
+
 
 
 

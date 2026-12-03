@@ -7,9 +7,9 @@
 
 # 个人信息
 
- - 刘博/男/1992年/未婚
+ - 刘博/男/1992年/已婚
  - 本科/安徽新华学院/安全工程专业
- - 工作年限：7年
+ - 工作年限：10年
  - Github：https://github.com/Blizzard-liu
  - 期望职位：Web前端
 
@@ -20,8 +20,8 @@
 # 联系方式
 
 - 手机：19956518671（```微信号```）
-- Email：1095796478@qq.com （```或 blizzard.liubo@gmail.com```）
-- 现居： 合肥包河区
+- Email：1095796478@qq.com 
+- 现居： 合肥瑶海区三十埠
 
 ---
 
@@ -79,7 +79,7 @@
 
 
 
-https://user-images.githubusercontent.com/20244432/149737035-a6fac3e2-02d6-44f3-9b60-d713151403bb.mp4
+
 
 
 

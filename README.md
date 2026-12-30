@@ -1,5 +1,5 @@
 
-# Web前端开发
+# AI全栈开发
 
 
 
@@ -12,7 +12,7 @@
  - 本科/安徽新华学院/安全工程专业
  - 工作年限：10年
  - Github：https://github.com/Blizzard-liu
- - 期望职位：Web前端
+ - 期望职位：全栈开发
 
 
 
@@ -22,17 +22,15 @@
 
 - 手机：19956518671（```微信号```）
 - Email：1095796478@qq.com 
-- 现居： 合肥瑶海区三十埠
+- 现居： 合肥
 
 ---
 
 # 技能清单
  
-- Vue前端开发经验
-- Electron桌面端开发经验
-- 微信小程序开发经验
-- 安卓原生(java, kotlin)开发经验
-- React native 开发经验
+- 全栈开发：AI 全栈 + Java 项目 + SpringBoot + Vue 3 + MySQL
+- 移动端：Android 原生（Java、Kotlin）开发经验、React Native 开发经验
+- Web 与桌面端：Web 前端开发经验、Electron 桌面端开发经验、three.js、微信小程序开发经验
 
 ---
 
@@ -47,8 +45,8 @@
 
 桌面端低代码平台,实时监控地铁站台各个设备的运行情况,主要包括的模块有工程页面制作,组件拖拽,精灵页面制作,视频监控.实时报警,点位管理,菜单管理等
 
-- 主要负责Electron项目搭建,组态画布页面开发,websocket数据通信,组件拖拽,工程页面和精灵页面开发,项目难点攻克
-- 技术栈: electron16+vue3+vite2+element-plus
+- 主要负责Electron项目搭建,组态画布页面开发,websocket数据通信,组件拖拽,工程页面和精灵页面开发,项目难点攻克,后端部分接口的开发
+- 技术栈: 前端 Electron 16 + Vue 3 + Vite 2 + Element Plus    后端 Java + SpringBoot + MySQL
 
 
 <img width="1920" height="1080" alt="ScreenShot_2026-12-03_162741_180" src="https://github.com/user-attachments/assets/74aee6da-8879-45c6-8557-f3fd1274b8fd" />
@@ -67,11 +65,12 @@
 
 
 ### 财务报销系统
-财务报销系统的目的是为了减少线下繁琐的报销流程，方便快捷的在线上处理完基本流程，提升工作效率，缩短报销周期。本系统基于钉钉微应用开发，有手机端版本和pc端版本，同时还有报销管理后台，本系统前端项目都是本人独自开发完成
+财务报销系统的目的是为了减少线下繁琐的报销流程，方便快捷的在线上处理完基本流程，提升工作效率，缩短报销周期。本系统基于钉钉微应用开发，有手机端版本和pc端版本，同时还有报销管理后台，本系统前端项目都是本人独自开发完成,并参与后端部分接口的开发
 
 - #### 报销管理后台:
 
-  此项目使用技术 vue全家桶 + elementUI + ECharts + scss
+ - 技术栈： 前端 vue全家桶 + elementUI + ECharts + scss 
+         后端 Java + SpringBoot + MySQL
   
   ![image](https://user-images.githubusercontent.com/20244432/149732929-d6ac0d5c-d09e-4c5f-b63c-a07937436edd.png)
 ![image](https://user-images.githubusercontent.com/20244432/149733061-f396d225-7698-4e7d-9c62-97112ac5087c.png)
@@ -82,7 +81,9 @@
 
 
 - #### 钉钉报销系统
-  钉钉微应用,包括pc端和手机端，一套代码，此项目使用技术 vue全家桶 + vant +  scss + 钉钉api。
+  钉钉微应用,包括pc端和手机端，一套代码
+  - 技术栈： 前端 vue全家桶 + vant +  scss + 钉钉api  后端 Java + SpringBoot + MySQL
+          
   该项目复杂点是有很多表单页草稿要临时保存在本地，下次进来时直接恢复数据，预览返回也要回显数据，这里使用keep-alive + localStorage保存回显数据，路由之间相互跳转，数据传递稍稍复杂，还    有ios布局兼容性问题，需要用ios手机调   试排查问题
   
   ![image](https://user-images.githubusercontent.com/20244432/149734985-7df0cb29-45a8-40f3-b213-57aeff85b83c.png)
